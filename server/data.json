@@ -1,0 +1,147 @@
+{
+  "Users": [
+    {
+      "ID": "04d0f0e1b33712f69451846ca27f27b32d0c4155339d830f031675868db3ae34",
+      "Name": "паопк",
+      "Phone": "67557675765765",
+      "Email": "1234@bk.ru",
+      "PasswordHash": "8574b459eaa703e5f6a8868b214be55cb697a92beadb6a607e0a895d5a62c530",
+      "Salt": "d5c667fcb8f11ae6660583d75b28d67ec1434e6f3a17b79890dad9d8ab714cb9",
+      "Favorites": []
+    },
+    {
+      "ID": "7885ce213e3d8610b1adf773a6b21e2b9191d27cc9201a117f211e0fea2f0432",
+      "Name": "???????? ????????????",
+      "Phone": "+79990000000",
+      "Email": "test1796476624928@example.com",
+      "PasswordHash": "b1af2c65d465649c883cff7d0713cdb031fbb2f21b2d24e1aba8a76eb675e59f",
+      "Salt": "c5a3315f7af203f683aeb9aa42b60864d7937e3e4f832c5e02b1aeeb5d2bf25f",
+      "Favorites": []
+    },
+    {
+      "ID": "769b1d9cfcb281f3f14e49a1652ef2efa582ed5e9daf7b55a159a4de08a6293f",
+      "Name": "Ярослава",
+      "Phone": "+79395674567",
+      "Email": "yaroslava.myakota@gmail.com",
+      "PasswordHash": "ab967d11a8b9ed121e2dd2d1faf78c15d8923261b19b8ae10a9e9ab9f094da04",
+      "Salt": "355698e73e5a111848f89b709a33c26f3a84738f801b9423e62f44367ab10e4b",
+      "Favorites": [
+        "product-8"
+      ]
+    },
+    {
+      "ID": "f5e0262861c0de4799f0b8c43d59708866e17349f3936a02ee8bb29c19881dd3",
+      "Name": "Имррр Ололддбд",
+      "Phone": "67557675765765",
+      "Email": "yaroslavamyakota@yandex.ru",
+      "PasswordHash": "44237a04ad81c252ed9d5733abb2e96236a09e50b8d73fb5805abb9fdd121f37",
+      "Salt": "01c3ab6a25fe9673956ffe935b48172d24958ef66859c84cc2a260666cc9758b",
+      "Favorites": []
+    },
+    {
+      "ID": "e7908989eaed373f5ce02059e5eda9ec8685006d553780c76fb4caae1b0ad65e",
+      "Name": "Имррр Ололддбд",
+      "Phone": "67557675765765",
+      "Email": "yaroslava.myakota@bk.ru",
+      "PasswordHash": "dfca6d2510a177fc469bd160eda8354d7d1a223e6aba07af7a9c26b35490275b",
+      "Salt": "920b3b2bb32156534971376beac3c8d022dde449e131e4cb0535bf9536de6e85",
+      "Favorites": [
+        "product-2",
+        "product-3"
+      ]
+    },
+    {
+      "ID": "2748c8a6a0cb5fd2fed75b80b8fab1697833c00bbab222c424532f3f6c927617",
+      "Name": "Мякота Ярослава",
+      "Phone": "+79683368673",
+      "Email": "12345@bk.ru",
+      "PasswordHash": "1eb9ce33aef288369b6f5de67ce564f831ee7258e2e5c8a3ea3af198913165c6",
+      "Salt": "bcc4c20960803ee7574b5677ad2ca23786df8a1dc9462c94f0ec6753d5720b2b",
+      "Favorites": [
+        "product-1",
+        "product-2"
+      ]
+    }
+  ],
+  "Orders": [
+    {
+      "Number": "PF-261205183707",
+      "Date": "05.12.2026 18:37",
+      "UserID": "2748c8a6a0cb5fd2fed75b80b8fab1697833c00bbab222c424532f3f6c927617",
+      "Status": "Оформлен",
+      "Items": [
+        {
+          "ID": "product-2",
+          "Name": "PERFECT Sports Diesel",
+          "Quantity": 1,
+          "Price": 5200
+        }
+      ],
+      "Subtotal": 5200,
+      "PromoCode": "",
+      "Discount": 0,
+      "Total": 5200
+    },
+    {
+      "Number": "PF-261205172547",
+      "Date": "05.12.2026 17:25",
+      "UserID": "769b1d9cfcb281f3f14e49a1652ef2efa582ed5e9daf7b55a159a4de08a6293f",
+      "Status": "Оформлен",
+      "Items": [
+        {
+          "Name": "Garden of Life Organic Plant Protein",
+          "Quantity": 1,
+          "Price": 5900
+        },
+        {
+          "Name": "Orgain Organic Protein",
+          "Quantity": 2,
+          "Price": 6200
+        }
+      ],
+      "Subtotal": 0,
+      "PromoCode": "",
+      "Discount": 0,
+      "Total": 16470
+    },
+    {
+      "Number": "PF-261205171927",
+      "Date": "05.12.2026 17:19",
+      "UserID": "04d0f0e1b33712f69451846ca27f27b32d0c4155339d830f031675868db3ae34",
+      "Status": "Оформлен",
+      "Items": [
+        {
+          "Name": "Sunwarrior Classic Plus",
+          "Quantity": 1,
+          "Price": 4800
+        },
+        {
+          "Name": "PERFECT Sports Diesel",
+          "Quantity": 1,
+          "Price": 5200
+        }
+      ],
+      "Subtotal": 0,
+      "PromoCode": "",
+      "Discount": 0,
+      "Total": 10000
+    },
+    {
+      "Number": "PF-261205171901",
+      "Date": "05.12.2026 17:19",
+      "UserID": "04d0f0e1b33712f69451846ca27f27b32d0c4155339d830f031675868db3ae34",
+      "Status": "Оформлен",
+      "Items": [
+        {
+          "Name": "Optimum Nutrition Plant Protein",
+          "Quantity": 2,
+          "Price": 4500
+        }
+      ],
+      "Subtotal": 0,
+      "PromoCode": "",
+      "Discount": 0,
+      "Total": 9000
+    }
+  ]
+}

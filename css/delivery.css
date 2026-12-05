@@ -140,9 +140,23 @@
     font-weight: 700;
 }
 
-.section-heading {
-    max-width: 650px;
-    margin-bottom: 28px;
+.delivery-options__heading {
+    max-width: none;
+    margin-bottom: 32px;
+}
+
+.delivery-options__heading > div {
+    min-width: 0;
+    flex: 1 1 620px;
+}
+
+.delivery-options__heading h2 {
+    max-width: 700px;
+}
+
+.delivery-options__heading p {
+    flex: 0 1 390px;
+    margin-bottom: 6px;
 }
 
 .section-heading h2,

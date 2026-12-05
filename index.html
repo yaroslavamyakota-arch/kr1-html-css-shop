@@ -7,8 +7,9 @@
 <link href="css/style.css" rel="stylesheet"/>
 <link href="css/index.css" rel="stylesheet"/>
 <link href="css/responsive.css" rel="stylesheet"/>
-<script defer="" src="js/main.js">
-</script>
+<link href="css/features.css" rel="stylesheet"/>
+<script defer="" src="js/data.js"></script>
+<script defer="" src="js/main.js"></script>
 <meta content="PlantFuel — растительные протеины для активного ритма жизни." name="description"/>
 <title>
    PlantFuel — растительный протеин
@@ -44,6 +45,12 @@
 <a class="site-nav__link" href="contacts.html">
       Контакты
      </a>
+
+<div class="site-nav__extra" aria-label="Сервисы магазина">
+<a class="site-nav__link" href="favorites.html">Избранное <span class="nav-count" data-favorites-count>0</span></a>
+<a class="site-nav__link" href="account.html">Личный кабинет</a>
+
+</div>
 </nav>
 <div class="header-contact">
 <a href="tel:+74951234567">
@@ -53,7 +60,7 @@
       Ежедневно, 10:00–20:00
      </span>
 </div>
-<button aria-label="Открыть корзину" class="header-cart" data-cart-open="" type="button">
+<a class="header-cart" href="cart.html" aria-label="Перейти в корзину">
 <svg aria-hidden="true" viewbox="0 0 24 24">
 <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6">
 </path>
@@ -68,10 +75,8 @@
 <b class="cart-count" data-cart-count="">
       0
      </b>
-</button>
-<a class="button button--small" href="catalog.html">
-     Выбрать протеин
-    </a>
+</a>
+
 </div>
 </header>
 <main id="main-content" tabindex="-1">
@@ -532,6 +537,8 @@
 <a href="contacts.html">
       Контакты
      </a>
+<a href="favorites.html">Избранное</a>
+<a href="account.html">Личный кабинет</a>
 </div>
 <div class="footer-contact">
 <h3 class="footer__title">Контакты</h3>
@@ -617,6 +624,7 @@
       0 ₽
      </strong>
 </div>
+<a class="cart-full-link" href="cart.html">Перейти в полную корзину</a>
 <button class="button button--full" data-checkout="" type="button">
      Оформить заказ
     </button>
@@ -720,7 +728,7 @@
      Отправить заявку
     </button>
 <p aria-live="polite" class="success-message" hidden="" id="success-message" role="status">
-     Это демонстрационная форма: поля проверены, но заявка не отправлена на сервер. Для реальных заказов нужно подключить серверную обработку.
+     Спасибо! Мы получили вашу заявку.
     </p>
 </form>
 </dialog>

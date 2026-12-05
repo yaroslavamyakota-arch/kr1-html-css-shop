@@ -11,8 +11,9 @@
 <link href="css/style.css" rel="stylesheet"/>
 <link href="css/delivery.css" rel="stylesheet"/>
 <link href="css/responsive.css" rel="stylesheet"/>
-<script defer="True" src="js/main.js">
-</script>
+<link href="css/features.css" rel="stylesheet"/>
+<script defer src="js/data.js"></script>
+<script defer src="js/main.js"></script>
 </head>
 <body><a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
 <header class="site-header">
@@ -44,6 +45,12 @@
 <a class="site-nav__link" href="contacts.html">
       Контакты
      </a>
+
+<div class="site-nav__extra" aria-label="Сервисы магазина">
+<a class="site-nav__link" href="favorites.html">Избранное <span class="nav-count" data-favorites-count>0</span></a>
+<a class="site-nav__link" href="account.html">Личный кабинет</a>
+
+</div>
 </nav>
 <div class="header-contact">
 <a href="tel:+74951234567">
@@ -53,7 +60,7 @@
       Ежедневно, 10:00–20:00
      </span>
 </div>
-<button aria-label="Открыть корзину" class="header-cart" data-cart-open="" type="button">
+<a class="header-cart" href="cart.html" aria-label="Перейти в корзину">
 <svg aria-hidden="true" viewbox="0 0 24 24">
 <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6">
 </path>
@@ -68,10 +75,8 @@
 <b class="cart-count" data-cart-count="">
       0
      </b>
-</button>
-<a class="button button--small" href="catalog.html">
-     Выбрать протеин
-    </a>
+</a>
+
 </div>
 </header>
 <main class="page-main delivery-page" id="main-content" tabindex="-1">
@@ -91,7 +96,7 @@
 </section>
 <section class="section delivery-options">
 <div class="container">
-<div class="section-heading"><span class="eyebrow">КАК ПОЛУЧИТЬ ЗАКАЗ</span><h2>Выберите удобный способ</h2><p>Подробности по конкретному заказу подтвердит консультант.</p></div>
+<div class="section-heading delivery-options__heading"><div><span class="eyebrow">КАК ПОЛУЧИТЬ ЗАКАЗ</span><h2>Выберите удобный способ</h2></div><p>Подробности по конкретному заказу подтвердит консультант.</p></div>
 <div class="delivery-cards">
 <article class="delivery-card"><span class="delivery-card__number">01 / МОСКВА</span><div class="delivery-card__icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 7h11v11H3zM14 11h4l3 3v4h-7z"></path><circle cx="7" cy="19" r="2"></circle><circle cx="18" cy="19" r="2"></circle></svg></div><h3>Курьерская доставка</h3><p>Привезём заказ по согласованному адресу. Удобный день и временной интервал уточним при подтверждении.</p><span class="delivery-card__note">Ориентир: 1–2 рабочих дня. Стоимость подтвердим по адресу</span></article>
 <article class="delivery-card"><span class="delivery-card__number">02 / РЕГИОНЫ</span><div class="delivery-card__icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 17 17 4M7 4h10v10"></path></svg></div><h3>Доставка по России</h3><p>Отправим заказ в ваш город. Подберём доступный способ отправки и сообщим ориентировочные сроки.</p><span class="delivery-card__note">Ориентир: 3–10 рабочих дней. Стоимость — по тарифу службы</span></article>
@@ -169,6 +174,8 @@
 <a href="contacts.html">
       Контакты
      </a>
+<a href="favorites.html">Избранное</a>
+<a href="account.html">Личный кабинет</a>
 </div>
 <div class="footer-contact">
 <h3 class="footer__title">Контакты</h3>
@@ -254,6 +261,7 @@
       0 ₽
      </strong>
 </div>
+<a class="cart-full-link" href="cart.html">Перейти в полную корзину</a>
 <button class="button button--full" data-checkout="" type="button">
      Оформить заказ
     </button>
@@ -357,7 +365,7 @@
      Отправить заявку
     </button>
 <p aria-live="polite" class="success-message" hidden="" id="success-message" role="status">
-     Это демонстрационная форма: поля проверены, но заявка не отправлена на сервер. Для реальных заказов нужно подключить серверную обработку.
+     Спасибо! Мы получили вашу заявку.
     </p>
 </form>
 </dialog>
