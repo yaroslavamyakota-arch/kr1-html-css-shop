@@ -10,6 +10,8 @@
 <link href="css/features.css" rel="stylesheet"/>
 <script defer src="js/data.js"></script>
 <script defer src="js/main.js"></script>
+<link rel="stylesheet" href="react-dist/plantfuel-react.css">
+<script type="module" src="react-dist/plantfuel-react.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
@@ -38,20 +40,8 @@
 </header>
 <main class="container feature-main" id="main-content" tabindex="-1">
   <section class="feature-hero"><span class="eyebrow">ВАШ ВЫБОР • PLANTFUEL</span><h1>Корзина</h1><p>Изменяйте количество товаров, удаляйте лишнее и проверьте итоговую сумму.</p></section>
-  <section class="cart-page-layout">
-    <div class="feature-card cart-products-card"><div class="cart-card-heading"><span class="eyebrow">ВАШ ВЫБОР</span><h2>Товары в корзине</h2></div><div id="cart-page-items" class="cart-page-items"></div><div id="cart-page-empty" class="feature-empty"><h2>Корзина пока пуста</h2><p>Добавьте протеин из каталога.</p><a class="button" href="catalog.html">Перейти в каталог</a></div><button class="cart-clear" type="button" data-cart-clear>Очистить корзину</button></div>
-    <aside class="feature-card cart-summary"><span class="eyebrow">PLANTFUEL CHECKOUT</span><h2>Ваш заказ</h2>
-      <form class="promo-form" id="promo-form"><label for="promo-code">Промокод</label><div class="promo-entry"><input id="promo-code" name="promo" type="text" placeholder="Например, PLANT10" autocomplete="off"><button class="button button--small" type="submit">Применить</button></div><p class="promo-status" id="promo-status">Введите промокод и получите скидку</p><button class="promo-remove" type="button" data-promo-remove>Убрать промокод</button></form>
-      <div class="cart-totals"><div><span>Товары</span><strong id="cart-page-subtotal">0 ₽</strong></div><div><span>Скидка</span><strong class="discount-value" id="cart-page-discount">− 0 ₽</strong></div><div class="cart-total"><span>Итого</span><strong id="cart-page-total">0 ₽</strong></div></div><p class="feature-note">Заполните контакты, чтобы сохранить заказ в личном кабинете. Промокоды: PLANT10 — скидка 10%; WELCOME500 — скидка 500 ₽ при сумме от 3 000 ₽.</p>
-      <form id="cart-checkout-form" class="account-form">
-        <label for="cart-name">Имя<input id="cart-name" name="name" type="text" minlength="2" required placeholder="Ваше имя"/></label>
-        <label for="cart-phone">Телефон<input id="cart-phone" name="phone" type="tel" pattern="[+0-9()\s-]{10,20}" required placeholder="+7 (999) 123-45-67"/></label>
-        <label for="cart-email">E-mail<input id="cart-email" name="email" type="email" required placeholder="name@example.com"/></label>
-        <button class="button button--full" type="submit">Оформить заказ</button>
-      </form>
-    </aside>
-  </section>
-</main>
+  <div id="cart-react-root"></div>
+<div hidden><form id="cart-checkout-form"><input id="cart-name" name="name"><input id="cart-phone" name="phone"><input id="cart-email" name="email"><button type="submit"></button></form><input id="selected-product"><div id="order-cart-summary"></div></div></main>
 <footer class="site-footer">
 <div class="container footer-grid">
 <div class="footer-brand-block">

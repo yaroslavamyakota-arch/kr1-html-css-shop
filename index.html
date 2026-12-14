@@ -14,6 +14,8 @@
 <title>
    PlantFuel — растительный протеин
   </title>
+<link rel="stylesheet" href="react-dist/plantfuel-react.css">
+<script type="module" src="react-dist/plantfuel-react.js"></script>
 </head>
 <body><a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
 <header class="site-header">
@@ -369,100 +371,7 @@
 </div>
 </div>
 </section>
-<section class="section reviews-section">
-<div class="container">
-<div class="section-heading">
-<div>
-<span class="eyebrow">
-        ОТЗЫВЫ ПОКУПАТЕЛЕЙ
-       </span>
-<h2>
-        Что говорят о выборе
-       </h2>
-<p>
-        Впечатления о вкусах, текстуре и удобстве использования.
-       </p>
-</div>
-<div class="review-controls">
-<button aria-label="Предыдущий отзыв" class="review-control" data-review-prev="" type="button">
-        ‹
-       </button>
-<button aria-label="Следующий отзыв" class="review-control" data-review-next="" type="button">
-        ›
-       </button>
-</div>
-</div>
-<div class="review-window">
-<div class="review-track" id="review-track">
-<article class="review-card">
-<div class="review-card__top">
-<span class="review-stars">
-          ★★★★★
-         </span>
-<span>
-          Optimum Nutrition
-         </span>
-</div>
-<blockquote>
-         «Вкус ванили мягкий, без резкой сладости. Размешиваю порцию в шейкере с овсяным молоком — комочков почти не остаётся. Иногда добавляю банан и лёд, получается хороший плотный коктейль после тренировки. Упаковки хватает надолго, поэтому для ежедневного использования вариант удобный».
-        </blockquote>
-<strong>
-         Алина
-        </strong>
-<small>
-         Покупатель
-        </small>
-</article>
-<article class="review-card">
-<div class="review-card__top">
-<span class="review-stars">
-          ★★★★★
-         </span>
-<span>
-          Sunwarrior Classic Plus
-         </span>
-</div>
-<blockquote>
-         «Выбрала Sunwarrior из-за состава и приятного ванильного вкуса. Добавляю его в смузи, овсяную кашу и иногда в тесто для панкейков. В напитке вкус не перебивает остальные ингредиенты, а текстура получается достаточно однородной. Для меня это удобно, потому что один продукт можно использовать в разных рецептах».
-        </blockquote>
-<strong>
-         Мария
-        </strong>
-<small>
-         Покупатель
-        </small>
-</article>
-<article class="review-card">
-<div class="review-card__top">
-<span class="review-stars">
-          ★★★★★
-         </span>
-<span>
-          Orgain Organic Protein
-         </span>
-</div>
-<blockquote>
-         «У Orgain выраженный шоколадный вкус, но он не кажется слишком приторным. Чаще всего смешиваю с бананом и растительным молоком, а по выходным добавляю в тесто для панкейков. Порошок хорошо подходит для таких рецептов и помогает разнообразить обычный завтрак. В целом покупкой довольна, особенно если хочется именно шоколадный вариант».
-        </blockquote>
-<strong>
-         Екатерина
-        </strong>
-<small>
-         Покупатель
-        </small>
-</article>
-</div>
-</div>
-<div aria-label="Переключение отзывов" class="review-dots">
-<button aria-label="Отзыв 1" class="review-dot is-active" data-review-dot="0">
-</button>
-<button aria-label="Отзыв 2" class="review-dot" data-review-dot="1">
-</button>
-<button aria-label="Отзыв 3" class="review-dot" data-review-dot="2">
-</button>
-</div>
-</div>
-</section>
+
 <section class="section faq-section">
 <div class="container faq-container">
 <div>
@@ -479,32 +388,7 @@
        Связаться с нами ↗
       </a>
 </div>
-<div class="faq-list">
-<details>
-<summary>
-        Чем растительный протеин отличается от сывороточного?
-       </summary>
-<p>
-        Растительный протеин получают из сырья растительного происхождения: например, гороха, риса или сои. Точный состав зависит от продукта.
-       </p>
-</details>
-<details>
-<summary>
-        Какой вкус выбрать?
-       </summary>
-<p>
-        Если сомневаетесь, начните с привычного вкуса — ванили или шоколада. Также обращайте внимание на состав и подсластители.
-       </p>
-</details>
-<details>
-<summary>
-        Можно ли заказать доставку?
-       </summary>
-<p>
-        Условия и сроки доставки уточняются при оформлении заявки. Доставка предусмотрена по Москве и другим регионам России.
-       </p>
-</details>
-</div>
+<div class="faq-list" id="faq-react-root"></div>
 </div>
 </section>
 </main>

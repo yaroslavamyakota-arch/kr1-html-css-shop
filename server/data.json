@@ -7,7 +7,10 @@
       "Email": "1234@bk.ru",
       "PasswordHash": "8574b459eaa703e5f6a8868b214be55cb697a92beadb6a607e0a895d5a62c530",
       "Salt": "d5c667fcb8f11ae6660583d75b28d67ec1434e6f3a17b79890dad9d8ab714cb9",
-      "Favorites": []
+      "Favorites": [
+        "product-2",
+        "product-1"
+      ]
     },
     {
       "ID": "7885ce213e3d8610b1adf773a6b21e2b9191d27cc9201a117f211e0fea2f0432",
@@ -64,6 +67,30 @@
     }
   ],
   "Orders": [
+    {
+      "Number": "PF-261207114837",
+      "Date": "07.12.2026 11:48",
+      "UserID": "04d0f0e1b33712f69451846ca27f27b32d0c4155339d830f031675868db3ae34",
+      "Status": "Оформлен",
+      "Items": [
+        {
+          "ID": "product-1",
+          "Name": "Optimum Nutrition Plant Protein",
+          "Quantity": 1,
+          "Price": 4500
+        },
+        {
+          "ID": "product-2",
+          "Name": "PERFECT Sports Diesel",
+          "Quantity": 1,
+          "Price": 5200
+        }
+      ],
+      "Subtotal": 9700,
+      "PromoCode": "",
+      "Discount": 0,
+      "Total": 9700
+    },
     {
       "Number": "PF-261205183707",
       "Date": "05.12.2026 18:37",

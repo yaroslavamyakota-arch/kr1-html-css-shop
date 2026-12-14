@@ -258,6 +258,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const checkoutForm = document.getElementById('cart-checkout-form');
         if (cartEmpty) cartEmpty.hidden = cart.length > 0;
         if (checkoutForm) checkoutForm.hidden = cart.length === 0;
+        if (window.PlantFuelBridge) window.dispatchEvent(new CustomEvent('pf:change'));
     }
 
     function addToCart(item) {
@@ -466,6 +467,7 @@ document.addEventListener('DOMContentLoaded', function () {
         document.querySelectorAll('[data-favorites-count]').forEach(function (count) {
             count.textContent = favorites.length;
         });
+        if (window.PlantFuelBridge) window.dispatchEvent(new CustomEvent('pf:change'));
     }
 
     document.addEventListener('click', function (event) {
@@ -716,11 +718,12 @@ document.addEventListener('DOMContentLoaded', function () {
                 count.textContent = favorites.length;
             });
 
-            if (!authPanel) return;
+            if (!authPanel) { notifyReact(); return; }
             return api('/api/orders').then(function (savedOrders) {
                 orders = normalizeOrders(savedOrders);
                 showAccount(true);
                 renderAccount();
+                notifyReact();
             });
         }).catch(function () {
             user = { name: '', phone: '', email: '' };
@@ -733,6 +736,7 @@ document.addEventListener('DOMContentLoaded', function () {
             renderAccountFavorites();
             document.querySelectorAll('[data-favorites-count]').forEach(function (count) { count.textContent = '0'; });
             if (authPanel) showAccount(false);
+            notifyReact();
         });
     }
 
@@ -963,13 +967,23 @@ document.addEventListener('DOMContentLoaded', function () {
     if (deliveryCity) deliveryCity.addEventListener('input', updateDeliveryInfo);
     updateDeliveryInfo();
 
-    // Кнопка «Наверх».
     const topButton = document.querySelector('.to-top');
     if (topButton) {
         window.addEventListener('scroll', function () { topButton.classList.toggle('is-visible', window.scrollY > 400); });
         topButton.addEventListener('click', function () { window.scrollTo(0, 0); });
     }
 
+    function notifyReact() { window.dispatchEvent(new CustomEvent('pf:change')); }
+    window.PlantFuelBridge = {
+        cart: function () { return cart.map(function (x) { return Object.assign({}, x); }); },
+        favorites: function () { return favorites.slice(); },
+        promo: function () { return appliedPromo ? Object.assign({}, appliedPromo) : null; },
+        profile: function () { return { id: user.id || null, name: user.name || '', phone: user.phone || '', email: user.email || '' }; },
+        applyPromo: function (code) { return api('/api/promo', 'POST', cartRequest(String(code || '').trim().toUpperCase())).then(function (quote) { appliedPromo = normalizePromoQuote(quote); renderCart(); notifyReact(); return appliedPromo; }); },
+        removePromo: function () { appliedPromo = null; writeStorage(STORAGE.promo, null); renderCart(); notifyReact(); },
+        refresh: notifyReact,
+        checkout: function (data) { var form = document.getElementById('cart-checkout-form'); if (!form) return; form.elements.name.value = data.name || ''; form.elements.phone.value = data.phone || ''; form.elements.email.value = data.email || ''; if (typeof form.requestSubmit === 'function') form.requestSubmit(); else form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })); }
+    };
     // Инициализация данных на странице.
     setupFavoriteButtons();
     updateFavoriteButtons();

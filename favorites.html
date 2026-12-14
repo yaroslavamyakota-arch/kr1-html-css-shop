@@ -10,6 +10,8 @@
 <link href="css/features.css" rel="stylesheet"/>
 <script defer src="js/data.js"></script>
 <script defer src="js/main.js"></script>
+<link rel="stylesheet" href="react-dist/plantfuel-react.css">
+<script type="module" src="react-dist/plantfuel-react.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
@@ -38,7 +40,7 @@
 </header>
 <main class="container feature-main" id="main-content" tabindex="-1">
   <section class="feature-hero"><span class="eyebrow">ВАШ ВЫБОР • PLANTFUEL</span><h1>Избранные товары</h1><p>Сохраняйте понравившиеся протеины, чтобы быстро вернуться к ним позже.</p></section>
-  <section class="feature-section"><div class="products-grid products-grid--catalog" id="favorites-grid"></div><div class="feature-empty" id="favorites-empty"><h2>Пока нет избранных товаров</h2><p>Нажмите на сердечко в карточке товара, чтобы добавить его сюда.</p><a class="button" href="catalog.html">Перейти в каталог</a></div></section>
+  <section class="feature-section"><div id="favorites-react-root"></div></section>
 </main>
 <footer class="site-footer">
 <div class="container footer-grid">
